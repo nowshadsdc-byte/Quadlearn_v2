@@ -20,6 +20,17 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Run with Docker
+
+Build the production image and start the app on port 6100:
+
+```bash
+docker build -t quadlear-v2 .
+docker run --rm -p 6100:6100 quadlear-v2
+```
+
+Open [http://localhost:6100](http://localhost:6100).
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
