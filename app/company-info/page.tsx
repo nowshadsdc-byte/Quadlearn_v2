@@ -9,6 +9,16 @@ export const metadata: Metadata = {
 
 const registrations = [
   {
+    label: "Legal business name",
+    value: "M/S. QUADLEARN",
+    note: "Legal entity name.",
+  },
+  {
+    label: "D-U-N-S Number",
+    value: "732333281",
+    note: "Data Universal Numbering System business identifier.",
+  },
+  {
     label: "Partnership registration",
     value: "KHP-574/2025",
     note: "Registered with the Registrar of Joint Stock Companies and Firms (RJSC) on 11 August 2025 under the Partnership Act, 1932.",

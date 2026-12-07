@@ -5,7 +5,7 @@ import PageIntro from "../../components/page-intro";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Contact QuadLearn by email, Facebook or at its registered Uttar Khan, Dhaka office.",
+    "Contact QuadLearn by phone, email, Facebook or at its registered Uttar Khan, Dhaka office.",
 };
 
 export default function ContactUsPage() {
@@ -23,6 +23,13 @@ export default function ContactUsPage() {
             <p className="eyebrow">Talk to QuadLearn</p>
             <h2>We’re here to connect.</h2>
             <ul className="contact-list">
+              <li>
+                <span className="contact-icon" aria-hidden="true">☎</span>
+                <div>
+                  <h3>Phone</h3>
+                  <a href="tel:+8801911115861">+880 1911-115861</a>
+                </div>
+              </li>
               <li>
                 <span className="contact-icon" aria-hidden="true">@</span>
                 <div>

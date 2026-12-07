@@ -43,6 +43,9 @@ export default function SiteFooter() {
             <h2>Connect</h2>
             <ul className="footer-links">
               <li>
+                <a href="tel:+8801911115861">+880 1911-115861</a>
+              </li>
+              <li>
                 <a href="mailto:quadlearn.academia@gmail.com">
                   quadlearn.academia@gmail.com
                 </a>
