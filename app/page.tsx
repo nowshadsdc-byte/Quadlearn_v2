@@ -160,13 +160,13 @@ export default function Home() {
               About our mission <span aria-hidden="true">→</span>
             </Link>
           </div>
-          <Image
+          {/* <Image
             src="/logo_quare.png"
             alt="QuadLearn brand mark"
             width={988}
             height={857}
             className="home-brand-mark"
-          />
+          /> */}
         </div>
       </section>
     </main>

@@ -8,6 +8,16 @@ const navLinks = [
   { href: "/contact-us", label: "Contact us" },
 ];
 
+const customerLinks = [
+  { href: "/faq", label: "FAQ" },
+  { href: "/customer-reviews", label: "Customer Reviews / Testimonials" },
+  { href: "/shipping-information", label: "Shipping Information" },
+  { href: "/return-refund-policy", label: "Return & Refund Policy" },
+  { href: "/privacy-policy", label: "Privacy Policy" },
+  { href: "/terms-conditions", label: "Terms & Conditions" },
+  { href: "/payment-methods", label: "Payment Methods" },
+];
+
 export default function SiteFooter() {
   return (
     <footer className="site-footer">
@@ -33,6 +43,16 @@ export default function SiteFooter() {
             <h2>Explore</h2>
             <ul className="footer-links">
               {navLinks.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href}>{item.label}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h2>Customer care</h2>
+            <ul className="footer-links">
+              {customerLinks.map((item) => (
                 <li key={item.href}>
                   <Link href={item.href}>{item.label}</Link>
                 </li>
